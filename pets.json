@@ -1,0 +1,6 @@
+[
+  { "type": "Dog", "age": 4, "tall": "0.75" },
+  { "type": "Cat", "age": 6, "tall": "0.5" },
+  { "type": "Turtle", "age": 2, "tall": "0.06" },
+  { "type": "Elephant", "age": 10, "tall": "6.5" }
+]
